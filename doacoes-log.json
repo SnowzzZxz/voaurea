@@ -4835,6 +4835,17 @@
       "metodo": "pix",
       "created_at": "2026-12-02T22:07:51.139Z",
       "paid_at": null
+    },
+    {
+      "id": "6b10ae9d07e2684365a7f3bc",
+      "nome": "Snow Lindão",
+      "email": null,
+      "whatsapp": null,
+      "valor": 19.9,
+      "status": "pending",
+      "metodo": "pix",
+      "created_at": "2026-12-02T23:49:49.475Z",
+      "paid_at": null
     }
   ]
 }
