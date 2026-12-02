@@ -4780,6 +4780,17 @@
       "metodo": "pix",
       "created_at": "2026-11-18T00:32:03.534Z",
       "paid_at": null
+    },
+    {
+      "id": "6b10437279b4e55ee353eea9",
+      "nome": "Ivan Marcello",
+      "email": null,
+      "whatsapp": null,
+      "valor": 19.9,
+      "status": "pending",
+      "metodo": "pix",
+      "created_at": "2026-12-02T16:12:34.797Z",
+      "paid_at": null
     }
   ]
 }
