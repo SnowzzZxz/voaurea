@@ -5179,14 +5179,14 @@
     },
     {
       "id": "6b1187f17fb3c4d887705fa1",
-      "nome": "Cliente",
+      "nome": "GABRIEL PEREIRA GUIMARAES",
       "email": null,
       "whatsapp": null,
       "valor": 9.99,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-03T15:17:05.047Z",
-      "paid_at": null
+      "paid_at": "2026-12-03T15:17:55.888Z"
     }
   ]
 }
