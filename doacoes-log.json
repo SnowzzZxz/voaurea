@@ -5275,6 +5275,17 @@
       "metodo": "pix",
       "created_at": "2026-12-03T18:41:04.017Z",
       "paid_at": "2026-12-03T18:41:51.083Z"
+    },
+    {
+      "id": "6b11b8b4a59661a92f6f979e",
+      "nome": "Larissa Vieira",
+      "email": null,
+      "whatsapp": null,
+      "valor": 19.9,
+      "status": "pending",
+      "metodo": "pix",
+      "created_at": "2026-12-03T18:45:08.329Z",
+      "paid_at": null
     }
   ]
 }
