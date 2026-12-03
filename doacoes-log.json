@@ -5469,7 +5469,7 @@
       "email": null,
       "whatsapp": null,
       "valor": 15.98,
-      "status": "pending",
+      "status": "expired",
       "metodo": "pix",
       "created_at": "2026-12-03T23:05:47.850Z",
       "paid_at": null
