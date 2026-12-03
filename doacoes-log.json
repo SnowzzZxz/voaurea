@@ -5374,6 +5374,17 @@
       "metodo": "pix",
       "created_at": "2026-12-03T21:12:10.409Z",
       "paid_at": null
+    },
+    {
+      "id": "6b11e2b2a59661a92f6f981f",
+      "nome": "Beatriz",
+      "email": null,
+      "whatsapp": null,
+      "valor": 15.5,
+      "status": "pending",
+      "metodo": "pix",
+      "created_at": "2026-12-03T21:44:18.735Z",
+      "paid_at": null
     }
   ]
 }
