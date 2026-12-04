@@ -5759,6 +5759,17 @@
       "metodo": "pix",
       "created_at": "2026-12-04T03:44:47.058Z",
       "paid_at": null
+    },
+    {
+      "id": "6b123d49330fc7b393eab3e4",
+      "nome": "Lucas",
+      "email": null,
+      "whatsapp": null,
+      "valor": 5,
+      "status": "pending",
+      "metodo": "pix",
+      "created_at": "2026-12-04T04:10:49.066Z",
+      "paid_at": null
     }
   ]
 }
