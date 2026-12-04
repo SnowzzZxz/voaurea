@@ -5608,14 +5608,14 @@
     },
     {
       "id": "6b121adfa59661a92f6f991d",
-      "nome": "Cliente",
+      "nome": "Igor Ambrosio Rodrigues de Lima",
       "email": null,
       "whatsapp": null,
       "valor": 7.99,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-04T01:43:59.262Z",
-      "paid_at": null
+      "paid_at": "2026-12-04T01:44:48.714Z"
     }
   ]
 }
