@@ -5707,14 +5707,14 @@
     },
     {
       "id": "6b12359b1dd4c51cec209e10",
-      "nome": "Cliente",
+      "nome": "PEDRO FELIPE BARRETO GUIMARAES",
       "email": null,
       "whatsapp": null,
       "valor": 7.99,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-04T03:38:03.579Z",
-      "paid_at": null
+      "paid_at": "2026-12-04T03:38:49.427Z"
     }
   ]
 }
