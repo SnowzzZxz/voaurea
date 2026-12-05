@@ -7112,6 +7112,17 @@
       "metodo": "pix",
       "created_at": "2026-12-05T21:39:17.741Z",
       "paid_at": null
+    },
+    {
+      "id": "6b1484d88a52c775a0d581aa",
+      "nome": "kkk",
+      "email": null,
+      "whatsapp": null,
+      "valor": 10,
+      "status": "pending",
+      "metodo": "pix",
+      "created_at": "2026-12-05T21:40:40.093Z",
+      "paid_at": null
     }
   ]
 }
