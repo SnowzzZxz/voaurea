@@ -6928,14 +6928,14 @@
     },
     {
       "id": "6b1445e274e8e9e5ab5c2087",
-      "nome": "Cliente",
+      "nome": "EZEQUIAS DA SILVA DOS SANTOS",
       "email": null,
       "whatsapp": null,
       "valor": 7.99,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-05T17:12:02.865Z",
-      "paid_at": null
+      "paid_at": "2026-12-05T17:12:27.905Z"
     }
   ]
 }
