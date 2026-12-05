@@ -6437,7 +6437,7 @@
       "email": null,
       "whatsapp": null,
       "valor": 7.99,
-      "status": "pending",
+      "status": "expired",
       "metodo": "pix",
       "created_at": "2026-12-05T02:23:24.647Z",
       "paid_at": null
