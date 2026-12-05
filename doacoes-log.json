@@ -6771,6 +6771,17 @@
       "metodo": "pix",
       "created_at": "2026-12-05T06:15:45.722Z",
       "paid_at": null
+    },
+    {
+      "id": "6b139d9a53bb0218fc42deec",
+      "nome": "teste",
+      "email": null,
+      "whatsapp": null,
+      "valor": 10,
+      "status": "expired",
+      "metodo": "pix",
+      "created_at": "2026-12-05T05:14:02.057Z",
+      "paid_at": null
     }
   ]
 }
