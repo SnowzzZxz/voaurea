@@ -6712,7 +6712,7 @@
       "email": null,
       "whatsapp": null,
       "valor": 7.99,
-      "status": "pending",
+      "status": "expired",
       "metodo": "pix",
       "created_at": "2026-12-05T05:45:27.969Z",
       "paid_at": null
