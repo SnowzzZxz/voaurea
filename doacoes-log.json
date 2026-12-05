@@ -6569,7 +6569,7 @@
       "email": null,
       "whatsapp": null,
       "valor": 12.98,
-      "status": "pending",
+      "status": "expired",
       "metodo": "pix",
       "created_at": "2026-12-05T03:52:36.636Z",
       "paid_at": null
