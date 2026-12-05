@@ -7104,14 +7104,14 @@
     },
     {
       "id": "6b1484858a52c775a0d581a9",
-      "nome": "Cliente",
+      "nome": "MATHEUS DA SILVA OLIVEIRA",
       "email": null,
       "whatsapp": null,
       "valor": 7.99,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-05T21:39:17.741Z",
-      "paid_at": null
+      "paid_at": "2026-12-05T21:41:16.274Z"
     },
     {
       "id": "6b1484d88a52c775a0d581aa",
