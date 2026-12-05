@@ -6503,7 +6503,7 @@
       "email": null,
       "whatsapp": null,
       "valor": 7.99,
-      "status": "pending",
+      "status": "expired",
       "metodo": "pix",
       "created_at": "2026-12-05T02:34:40.744Z",
       "paid_at": null
