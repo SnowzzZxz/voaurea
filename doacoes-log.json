@@ -7024,6 +7024,17 @@
       "metodo": "pix",
       "created_at": "2026-12-05T18:46:26.965Z",
       "paid_at": "2026-12-05T18:46:50.718Z"
+    },
+    {
+      "id": "6b145cf18a52c775a0d5810b",
+      "nome": "Marcelo Joemerson",
+      "email": null,
+      "whatsapp": null,
+      "valor": 19.9,
+      "status": "pending",
+      "metodo": "pix",
+      "created_at": "2026-12-05T18:50:25.459Z",
+      "paid_at": null
     }
   ]
 }
