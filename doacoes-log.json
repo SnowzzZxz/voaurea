@@ -6444,14 +6444,14 @@
     },
     {
       "id": "6b1376620d8906ba8384a666",
-      "nome": "Cliente",
+      "nome": "JHONATA DOS SANTOS ARAGAO",
       "email": null,
       "whatsapp": null,
       "valor": 7.99,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-05T02:26:42.410Z",
-      "paid_at": null
+      "paid_at": "2026-12-05T02:27:18.566Z"
     }
   ]
 }
