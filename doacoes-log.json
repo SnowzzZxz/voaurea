@@ -9268,6 +9268,17 @@
       "metodo": "pix",
       "created_at": "2026-12-06T15:43:24.016Z",
       "paid_at": "2026-12-06T15:43:46.737Z"
+    },
+    {
+      "id": "6b1582d48a52c775a0d5887f",
+      "nome": "Cliente",
+      "email": null,
+      "whatsapp": null,
+      "valor": 6.5,
+      "status": "pending",
+      "metodo": "pix",
+      "created_at": "2026-12-06T15:44:20.155Z",
+      "paid_at": null
     }
   ]
 }
