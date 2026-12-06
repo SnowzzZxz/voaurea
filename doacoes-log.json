@@ -8094,14 +8094,14 @@
     },
     {
       "id": "6b14fc228a52c775a0d58544",
-      "nome": "Cliente",
+      "nome": "JOSE CAUA FERREIRA DA SILVA",
       "email": null,
       "whatsapp": null,
       "valor": 7.99,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-06T06:09:38.469Z",
-      "paid_at": null
+      "paid_at": "2026-12-06T06:10:11.160Z"
     },
     {
       "id": "6b14fc168a52c775a0d58542",
