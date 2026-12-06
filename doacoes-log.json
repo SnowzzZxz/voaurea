@@ -7632,14 +7632,14 @@
     },
     {
       "id": "6b14d5c98a52c775a0d5839c",
-      "nome": "Cliente",
+      "nome": "MURILO AUGUSTO SILVA ARAUJO PEREIRA",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-06T03:26:01.412Z",
-      "paid_at": null
+      "paid_at": "2026-12-06T03:26:51.349Z"
     }
   ]
 }
