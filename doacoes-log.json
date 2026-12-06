@@ -8138,14 +8138,14 @@
     },
     {
       "id": "6b14fcd68a52c775a0d5854a",
-      "nome": "Cliente",
+      "nome": "JOAO VICTOR CONSTANTINO",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-06T06:12:38.043Z",
-      "paid_at": null
+      "paid_at": "2026-12-06T06:13:28.114Z"
     }
   ]
 }
