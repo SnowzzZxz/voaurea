@@ -8934,7 +8934,7 @@
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "expired",
       "metodo": "pix",
       "created_at": "2026-12-06T13:40:38.104Z",
       "paid_at": null
