@@ -8102,6 +8102,17 @@
       "metodo": "pix",
       "created_at": "2026-12-06T06:09:38.469Z",
       "paid_at": null
+    },
+    {
+      "id": "6b14fc168a52c775a0d58542",
+      "nome": "Cliente",
+      "email": null,
+      "whatsapp": null,
+      "valor": 7.99,
+      "status": "pending",
+      "metodo": "pix",
+      "created_at": "2026-12-06T06:09:26.214Z",
+      "paid_at": null
     }
   ]
 }
