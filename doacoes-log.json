@@ -8589,14 +8589,14 @@
     },
     {
       "id": "6b154d8f8a52c775a0d5873d",
-      "nome": "Cliente",
+      "nome": "LUCAS CRAVO MESSIAS DE CASTRO",
       "email": null,
       "whatsapp": null,
       "valor": 18.97,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-06T11:57:03.300Z",
-      "paid_at": null
+      "paid_at": "2026-12-06T11:57:29.123Z"
     }
   ]
 }
