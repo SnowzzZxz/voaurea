@@ -9029,14 +9029,14 @@
     },
     {
       "id": "6b1570d08a52c775a0d5880e",
-      "nome": "Cliente",
+      "nome": "SAVIO BARROS DA SILVA",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-06T14:27:28.208Z",
-      "paid_at": null
+      "paid_at": "2026-12-06T14:27:59.919Z"
     }
   ]
 }
