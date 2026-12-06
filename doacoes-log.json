@@ -8740,6 +8740,17 @@
       "metodo": "pix",
       "created_at": "2026-12-06T13:05:22.035Z",
       "paid_at": null
+    },
+    {
+      "id": "6b155e438a52c775a0d58795",
+      "nome": "Sena",
+      "email": null,
+      "whatsapp": null,
+      "valor": 10,
+      "status": "pending",
+      "metodo": "pix",
+      "created_at": "2026-12-06T13:08:19.941Z",
+      "paid_at": null
     }
   ]
 }
