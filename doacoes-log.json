@@ -9264,10 +9264,10 @@
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "paid",
+      "status": "pending",
       "metodo": "pix",
       "created_at": "2026-12-06T15:43:24.016Z",
-      "paid_at": "2026-12-06T15:43:46.737Z"
+      "paid_at": null
     }
   ]
 }
