@@ -8358,14 +8358,14 @@
     },
     {
       "id": "6b152be18a52c775a0d5867f",
-      "nome": "Cliente",
+      "nome": "IAGO SILVA FERNANDES",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-06T09:33:21.597Z",
-      "paid_at": null
+      "paid_at": "2026-12-06T09:34:12.559Z"
     }
   ]
 }
