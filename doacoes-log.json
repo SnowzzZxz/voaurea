@@ -8259,14 +8259,14 @@
     },
     {
       "id": "6b150f538a52c775a0d585fa",
-      "nome": "Cliente",
+      "nome": "MARCIO DOS SANTOS NAZARETH",
       "email": null,
       "whatsapp": null,
       "valor": 18.97,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-06T07:31:31.532Z",
-      "paid_at": null
+      "paid_at": "2026-12-06T07:32:40.020Z"
     }
   ]
 }
