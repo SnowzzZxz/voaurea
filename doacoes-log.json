@@ -9598,6 +9598,17 @@
       "metodo": "pix",
       "created_at": "2026-12-10T02:48:31.859Z",
       "paid_at": null
+    },
+    {
+      "id": "6b1a218c6f8f3842e79ffe3e",
+      "nome": "EMANUEL DA SILVA MACHADO",
+      "email": null,
+      "whatsapp": null,
+      "valor": 30,
+      "status": "pending",
+      "metodo": "pix",
+      "created_at": "2026-12-10T03:50:36.847Z",
+      "paid_at": null
     }
   ]
 }
