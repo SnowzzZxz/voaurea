@@ -9616,7 +9616,7 @@
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "expired",
       "metodo": "pix",
       "created_at": "2026-12-10T04:36:48.222Z",
       "paid_at": null
