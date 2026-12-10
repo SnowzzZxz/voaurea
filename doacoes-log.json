@@ -9708,6 +9708,17 @@
       "metodo": "pix",
       "created_at": "2026-12-10T15:00:25.298Z",
       "paid_at": null
+    },
+    {
+      "id": "6b1abea80917072e29746815",
+      "nome": "Cliente",
+      "email": null,
+      "whatsapp": null,
+      "valor": 7.99,
+      "status": "pending",
+      "metodo": "pix",
+      "created_at": "2026-12-10T15:00:56.955Z",
+      "paid_at": null
     }
   ]
 }
