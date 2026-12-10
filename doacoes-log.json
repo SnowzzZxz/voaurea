@@ -9521,6 +9521,17 @@
       "metodo": "pix",
       "created_at": "2026-12-10T01:15:29.869Z",
       "paid_at": null
+    },
+    {
+      "id": "6b1a063a6f8f3842e79ffe37",
+      "nome": "Awais Awais",
+      "email": null,
+      "whatsapp": null,
+      "valor": 45,
+      "status": "pending",
+      "metodo": "pix",
+      "created_at": "2026-12-10T01:54:02.467Z",
+      "paid_at": null
     }
   ]
 }
