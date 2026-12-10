@@ -9840,6 +9840,17 @@
       "metodo": "pix",
       "created_at": "2026-12-10T17:13:05.706Z",
       "paid_at": null
+    },
+    {
+      "id": "6b1ae0146f8f3842e79ffe5c",
+      "nome": "Cliente",
+      "email": null,
+      "whatsapp": null,
+      "valor": 6.5,
+      "status": "pending",
+      "metodo": "pix",
+      "created_at": "2026-12-10T17:23:32.449Z",
+      "paid_at": null
     }
   ]
 }
