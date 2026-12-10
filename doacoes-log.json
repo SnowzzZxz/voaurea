@@ -9986,14 +9986,14 @@
     },
     {
       "id": "6b1af8b46f8f3842e79ffe68",
-      "nome": "Amélia campos",
+      "nome": "Amelia Campos Pereira Lima",
       "email": null,
       "whatsapp": null,
       "valor": 20.4,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-10T19:08:36.015Z",
-      "paid_at": null
+      "paid_at": "2026-12-10T19:10:51.144Z"
     }
   ]
 }
