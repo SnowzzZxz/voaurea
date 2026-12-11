@@ -10489,6 +10489,17 @@
       "metodo": "pix",
       "created_at": "2026-12-11T02:11:16.808Z",
       "paid_at": null
+    },
+    {
+      "id": "6b1b5c53fa1210d2f134ba61",
+      "nome": "Uriel Xiter w0",
+      "email": null,
+      "whatsapp": null,
+      "valor": 10.2,
+      "status": "pending",
+      "metodo": "pix",
+      "created_at": "2026-12-11T02:13:39.102Z",
+      "paid_at": null
     }
   ]
 }
