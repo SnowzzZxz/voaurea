@@ -10918,6 +10918,17 @@
       "metodo": "pix",
       "created_at": "2026-12-11T04:39:39.155Z",
       "paid_at": "2026-12-11T04:41:59.367Z"
+    },
+    {
+      "id": "6b1b83d4fa1210d2f134ba77",
+      "nome": "Ryan Carlos",
+      "email": null,
+      "whatsapp": null,
+      "valor": 19.9,
+      "status": "pending",
+      "metodo": "pix",
+      "created_at": "2026-12-11T05:02:12.142Z",
+      "paid_at": null
     }
   ]
 }
