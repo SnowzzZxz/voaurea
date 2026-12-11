@@ -11328,14 +11328,14 @@
     },
     {
       "id": "6b1c7bb2679682fcb2806eab",
-      "nome": "Cliente",
+      "nome": "ALLEXANDRE LUIS SANTOS SALOMAO",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-11T22:39:46.132Z",
-      "paid_at": null
+      "paid_at": "2026-12-11T22:42:29.068Z"
     }
   ]
 }
