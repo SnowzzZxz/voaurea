@@ -11999,14 +11999,14 @@
     },
     {
       "id": "6b1da4f3a52288a73d9e939c",
-      "nome": "Cliente",
+      "nome": "ARTHUR DA SILVA REIS",
       "email": null,
       "whatsapp": null,
       "valor": 9.99,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-12T19:48:03.056Z",
-      "paid_at": null
+      "paid_at": "2026-12-12T19:51:27.588Z"
     }
   ]
 }
