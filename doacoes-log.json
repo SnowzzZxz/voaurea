@@ -11680,14 +11680,14 @@
     },
     {
       "id": "6b1d01d2a52288a73d9e9376",
-      "nome": "Cliente",
+      "nome": "Wesly Soares Silva",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-12T08:12:02.019Z",
-      "paid_at": null
+      "paid_at": "2026-12-12T08:13:27.336Z"
     }
   ]
 }
