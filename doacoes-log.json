@@ -11900,14 +11900,14 @@
     },
     {
       "id": "6b1d708ca52288a73d9e9391",
-      "nome": "Cliente",
+      "nome": "CAUA VINICIUS RABELO SANTOS",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-12T16:04:28.376Z",
-      "paid_at": null
+      "paid_at": "2026-12-12T16:07:27.622Z"
     },
     {
       "id": "6b1d7117a52288a73d9e9392",
