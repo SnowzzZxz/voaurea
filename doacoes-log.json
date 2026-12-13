@@ -12766,6 +12766,17 @@
       "metodo": "pix",
       "created_at": "2026-12-13T17:57:37.075Z",
       "paid_at": null
+    },
+    {
+      "id": "6b1edc94a52288a73d9e940d",
+      "nome": "Joao",
+      "email": null,
+      "whatsapp": null,
+      "valor": 10,
+      "status": "pending",
+      "metodo": "pix",
+      "created_at": "2026-12-13T17:57:40.494Z",
+      "paid_at": null
     }
   ]
 }
