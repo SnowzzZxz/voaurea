@@ -12491,6 +12491,17 @@
       "metodo": "pix",
       "created_at": "2026-12-13T06:05:10.742Z",
       "paid_at": null
+    },
+    {
+      "id": "6b1e376ca52288a73d9e93d4",
+      "nome": "Lucas Valim",
+      "email": null,
+      "whatsapp": null,
+      "valor": 30,
+      "status": "pending",
+      "metodo": "pix",
+      "created_at": "2026-12-13T06:13:00.621Z",
+      "paid_at": null
     }
   ]
 }
