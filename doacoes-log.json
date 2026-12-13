@@ -12249,6 +12249,17 @@
       "metodo": "pix",
       "created_at": "2026-12-13T01:40:40.774Z",
       "paid_at": null
+    },
+    {
+      "id": "6b1dfedfa52288a73d9e93bb",
+      "nome": "Varisvaldo guloso shshsh",
+      "email": null,
+      "whatsapp": null,
+      "valor": 19.9,
+      "status": "pending",
+      "metodo": "pix",
+      "created_at": "2026-12-13T02:11:43.464Z",
+      "paid_at": null
     }
   ]
 }
