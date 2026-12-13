@@ -12637,14 +12637,14 @@
     },
     {
       "id": "6b1ecfc6a52288a73d9e93ff",
-      "nome": "Cliente",
+      "nome": "PEDRO HENRIQUE COSTA DOS SANTOS",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-13T17:03:02.456Z",
-      "paid_at": null
+      "paid_at": "2026-12-13T17:03:48.481Z"
     }
   ]
 }
