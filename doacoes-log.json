@@ -12454,7 +12454,7 @@
       "email": null,
       "whatsapp": null,
       "valor": 9.99,
-      "status": "pending",
+      "status": "expired",
       "metodo": "pix",
       "created_at": "2026-12-13T04:02:42.316Z",
       "paid_at": null
