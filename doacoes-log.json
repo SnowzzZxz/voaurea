@@ -13704,14 +13704,14 @@
     },
     {
       "id": "6b1f82886740e51c10173ec2",
-      "nome": "Cliente",
+      "nome": "LUCIANO LIMA ALVES",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-14T05:45:44.458Z",
-      "paid_at": null
+      "paid_at": "2026-12-14T05:47:49.280Z"
     }
   ]
 }
