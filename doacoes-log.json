@@ -13323,7 +13323,7 @@
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "expired",
       "metodo": "pix",
       "created_at": "2026-12-14T02:46:52.195Z",
       "paid_at": null
