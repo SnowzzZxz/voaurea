@@ -14082,7 +14082,7 @@
       "email": null,
       "whatsapp": null,
       "valor": 6,
-      "status": "pending",
+      "status": "expired",
       "metodo": "pix",
       "created_at": "2026-12-14T20:31:04.977Z",
       "paid_at": null
