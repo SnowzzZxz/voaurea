@@ -13385,14 +13385,14 @@
     },
     {
       "id": "6b1f5db66740e51c10173ea4",
-      "nome": "Cliente",
+      "nome": "RAYSSA IZABELLY DA SILVA MESSIAS DOS SANTOS",
       "email": null,
       "whatsapp": null,
       "valor": 7.99,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-14T03:08:38.856Z",
-      "paid_at": null
+      "paid_at": "2026-12-14T03:11:50.018Z"
     },
     {
       "id": "6b1f5e256740e51c10173ea6",
