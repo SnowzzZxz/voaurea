@@ -14320,14 +14320,14 @@
     },
     {
       "id": "6b206eb5015e3658bb978363",
-      "nome": "Cliente",
+      "nome": "Daniel Lucas Ferreira Barbosa",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-14T22:33:25.684Z",
-      "paid_at": null
+      "paid_at": "2026-12-14T22:34:52.521Z"
     }
   ]
 }
