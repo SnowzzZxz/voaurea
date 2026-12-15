@@ -14738,14 +14738,14 @@
     },
     {
       "id": "6b218f0fb22f92eb31a1fc6e",
-      "nome": "Cliente",
+      "nome": "PETHUS LEON DOS SANTOS TEIXEIRA",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-15T19:03:43.135Z",
-      "paid_at": null
+      "paid_at": "2026-12-15T19:04:26.691Z"
     }
   ]
 }
