@@ -14386,14 +14386,14 @@
     },
     {
       "id": "6b20af83b22f92eb31a1fc4e",
-      "nome": "Cliente",
+      "nome": "Kauê Anthony dos Santos Silva",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-15T03:09:55.524Z",
-      "paid_at": null
+      "paid_at": "2026-12-15T03:10:34.008Z"
     }
   ]
 }
