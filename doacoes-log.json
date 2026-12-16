@@ -15413,7 +15413,7 @@
       "email": null,
       "whatsapp": null,
       "valor": 7.99,
-      "status": "pending",
+      "status": "expired",
       "metodo": "pix",
       "created_at": "2026-12-16T16:58:15.945Z",
       "paid_at": null
