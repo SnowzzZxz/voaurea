@@ -15233,14 +15233,14 @@
     },
     {
       "id": "6b22aff2b6972cd456d74d3f",
-      "nome": "Cliente",
+      "nome": "Bruno Barreto Santos",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-16T15:36:18.124Z",
-      "paid_at": null
+      "paid_at": "2026-12-16T15:36:55.245Z"
     }
   ]
 }
