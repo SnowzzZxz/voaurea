@@ -15200,14 +15200,14 @@
     },
     {
       "id": "6b22a9aab6972cd456d74d3d",
-      "nome": "Cliente",
+      "nome": "ARTUR VIEIRA DOS SANTOS",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-16T15:09:30.678Z",
-      "paid_at": null
+      "paid_at": "2026-12-16T15:10:29.753Z"
     },
     {
       "id": "6b22a998b6972cd456d74d3c",
