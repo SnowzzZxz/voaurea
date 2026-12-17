@@ -16025,14 +16025,14 @@
     },
     {
       "id": "6b234ae0aa58fee4789d60f5",
-      "nome": "Cliente",
+      "nome": "Vitor Martins da Silva",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-17T02:37:20.207Z",
-      "paid_at": null
+      "paid_at": "2026-12-17T02:38:10.018Z"
     }
   ]
 }
