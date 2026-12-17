@@ -16355,14 +16355,14 @@
     },
     {
       "id": "6b244e075fc391f382e5b451",
-      "nome": "Cliente",
+      "nome": "Renaldo Almeida Santos",
       "email": null,
       "whatsapp": null,
       "valor": 7.99,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-17T21:03:03.536Z",
-      "paid_at": null
+      "paid_at": "2026-12-17T21:04:54.612Z"
     }
   ]
 }
