@@ -15640,14 +15640,14 @@
     },
     {
       "id": "6b23277cb6972cd456d74d6a",
-      "nome": "Cliente",
+      "nome": "Gabriel Silvestre Ribeiro",
       "email": null,
       "whatsapp": null,
       "valor": 7.99,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-17T00:06:20.783Z",
-      "paid_at": null
+      "paid_at": "2026-12-17T00:06:56.880Z"
     }
   ]
 }
