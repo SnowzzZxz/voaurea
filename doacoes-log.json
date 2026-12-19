@@ -16740,14 +16740,14 @@
     },
     {
       "id": "6b26b7621469051f3eecfcf6",
-      "nome": "Cliente",
+      "nome": "João Vitor Figueiredo Lopes",
       "email": null,
       "whatsapp": null,
       "valor": 7.99,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-19T16:57:06.503Z",
-      "paid_at": null
+      "paid_at": "2026-12-19T16:58:02.128Z"
     }
   ]
 }
