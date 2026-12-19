@@ -16630,14 +16630,14 @@
     },
     {
       "id": "6b25e1011469051f3eecfce5",
-      "nome": "Cliente",
+      "nome": "Carlos Emanuel Conceição de Jesus",
       "email": null,
       "whatsapp": null,
       "valor": 7.99,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-19T01:42:25.867Z",
-      "paid_at": null
+      "paid_at": "2026-12-19T01:43:06.465Z"
     }
   ]
 }
