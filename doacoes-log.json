@@ -16872,14 +16872,14 @@
     },
     {
       "id": "6b271bff1469051f3eecfd09",
-      "nome": "Cliente",
+      "nome": "JOAO GUILHERME FERREIRA DA SILVA",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-20T00:06:23.901Z",
-      "paid_at": null
+      "paid_at": "2026-12-20T00:07:21.268Z"
     }
   ]
 }
