@@ -17268,14 +17268,14 @@
     },
     {
       "id": "6b2b03789ef1f21da6421307",
-      "nome": "Cliente",
+      "nome": "IVAN MARCELLO PELLUCIO ALECRIM",
       "email": null,
       "whatsapp": null,
       "valor": 34.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-22T23:10:48.574Z",
-      "paid_at": null
+      "paid_at": "2026-12-22T23:11:20.803Z"
     }
   ]
 }
