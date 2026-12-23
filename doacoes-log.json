@@ -17466,14 +17466,14 @@
     },
     {
       "id": "6b2bd513313a1d679b362f5d",
-      "nome": "Cliente",
+      "nome": "Ryan Goncalves Costa",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-23T14:05:07.988Z",
-      "paid_at": null
+      "paid_at": "2026-12-23T14:06:32.948Z"
     }
   ]
 }
