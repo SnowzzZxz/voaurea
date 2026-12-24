@@ -17686,14 +17686,14 @@
     },
     {
       "id": "6b2d97c485aa681b049b9115",
-      "nome": "Cliente",
+      "nome": "JOAO GABRIEL PEREIRA DOS ANJOS HERNANDES",
       "email": null,
       "whatsapp": null,
       "valor": 7.99,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-24T22:08:04.698Z",
-      "paid_at": null
+      "paid_at": "2026-12-24T22:09:35.815Z"
     }
   ]
 }
