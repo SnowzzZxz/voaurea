@@ -17719,14 +17719,14 @@
     },
     {
       "id": "6b2de825589aa1d79865cb7f",
-      "nome": "ROBUX",
+      "nome": "Vitor Hugo da Silva de Souza",
       "email": null,
       "whatsapp": null,
       "valor": 25,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-25T03:51:01.710Z",
-      "paid_at": null
+      "paid_at": "2026-12-25T03:57:44.348Z"
     }
   ]
 }
