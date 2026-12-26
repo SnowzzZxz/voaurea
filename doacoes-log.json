@@ -17994,14 +17994,14 @@
     },
     {
       "id": "6b3013fa2cebe326eaf180d9",
-      "nome": "Cliente",
+      "nome": "GABRIEL TORRES MARTINS",
       "email": null,
       "whatsapp": null,
       "valor": 7.99,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-26T19:22:34.542Z",
-      "paid_at": null
+      "paid_at": "2026-12-26T19:23:03.612Z"
     }
   ]
 }
