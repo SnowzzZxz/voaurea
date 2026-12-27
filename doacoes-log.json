@@ -18203,14 +18203,14 @@
     },
     {
       "id": "6b318482e195d974bcf1d1be",
-      "nome": "Cliente",
+      "nome": "Gabriel Alves de Brito Brizola",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-27T21:34:58.901Z",
-      "paid_at": null
+      "paid_at": "2026-12-27T21:36:10.760Z"
     }
   ]
 }
