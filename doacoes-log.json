@@ -18280,14 +18280,14 @@
     },
     {
       "id": "6b328f14e195d974bcf1d1d3",
-      "nome": "Cliente",
+      "nome": "Jair Firmino da Silva Neto",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-28T16:32:20.488Z",
-      "paid_at": null
+      "paid_at": "2026-12-28T16:33:16.887Z"
     }
   ]
 }
