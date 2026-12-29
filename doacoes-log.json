@@ -18346,14 +18346,14 @@
     },
     {
       "id": "6b33443fe195d974bcf1d1e8",
-      "nome": "Cliente",
+      "nome": "Luiz Fernando Xavier dos Santos",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-29T05:25:19.830Z",
-      "paid_at": null
+      "paid_at": "2026-12-29T05:27:56.847Z"
     }
   ]
 }
