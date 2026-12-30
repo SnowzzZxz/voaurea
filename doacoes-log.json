@@ -18456,14 +18456,14 @@
     },
     {
       "id": "6b346262621aa0cfa7dbc861",
-      "nome": "Cliente",
+      "nome": "Roger Rasmussen Porto",
       "email": null,
       "whatsapp": null,
       "valor": 7.99,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-30T01:46:10.283Z",
-      "paid_at": null
+      "paid_at": "2026-12-30T01:46:58.299Z"
     }
   ]
 }
