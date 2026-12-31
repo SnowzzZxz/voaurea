@@ -18621,14 +18621,14 @@
     },
     {
       "id": "6b35c78e621aa0cfa7dbc88e",
-      "nome": "Cliente",
+      "nome": "Samuel da Silva Laurindo",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2026-12-31T03:10:06.215Z",
-      "paid_at": null
+      "paid_at": "2026-12-31T03:10:47.961Z"
     }
   ]
 }
