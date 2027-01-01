@@ -18973,14 +18973,14 @@
     },
     {
       "id": "6b3817089e19ca47cce38466",
-      "nome": "Cliente",
+      "nome": "Micael Braga Costa",
       "email": null,
       "whatsapp": null,
       "valor": 7.99,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2027-01-01T21:13:44.210Z",
-      "paid_at": null
+      "paid_at": "2027-01-01T21:14:41.979Z"
     }
   ]
 }
