@@ -19226,14 +19226,14 @@
     },
     {
       "id": "6b3877309e19ca47cce3cc84",
-      "nome": "Cliente",
+      "nome": "Lucas Alves de Sousa",
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "paid",
       "metodo": "pix",
       "created_at": "2027-01-02T04:04:00.655Z",
-      "paid_at": null
+      "paid_at": "2027-01-02T04:04:28.915Z"
     }
   ]
 }
