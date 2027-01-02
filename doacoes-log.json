@@ -19153,7 +19153,7 @@
       "email": null,
       "whatsapp": null,
       "valor": 6.5,
-      "status": "pending",
+      "status": "expired",
       "metodo": "pix",
       "created_at": "2027-01-02T03:26:28.735Z",
       "paid_at": null
